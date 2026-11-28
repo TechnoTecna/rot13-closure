@@ -36,6 +36,7 @@ allPairs l =
     normL = map deburr l
     clos = filter (\x -> rot13 x `inTree` fromList normL) normL
 
+-- could be better
 prettyPrint :: [(String, String)] -> String
 prettyPrint = foldl (\x y -> x ++ fst y ++ "/" ++ snd y ++ "\n") ""
 
